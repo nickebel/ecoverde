@@ -1,0 +1,38 @@
+/* EcoVerde — design tokens */
+:root {
+  color-scheme: light;
+
+  /* Papel, tinta e superfícies */
+  --color-paper: #F6F5F0;
+  --color-clay: #ECEAE2;
+  --color-ink: #1A1D1A;
+  --color-muted: #5F665F;
+  --color-forest: #1B4332;
+  --color-action: #2D6A4F;
+  --color-action-hover: #40916C;
+  --color-line: rgba(26, 29, 26, 0.14);
+  --color-white: #FFFFFF;
+
+  /* Tipografia */
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", Arial, sans-serif;
+
+  /* Layout */
+  --content-wide: 1200px;
+  --content-reading: 68ch;
+  --page-gutter: clamp(20px, 5vw, 64px);
+  --radius-small: 3px;
+
+  /* Ritmo de espaçamento — escala de 4/8 px */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+}
