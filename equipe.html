@@ -1,12 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EcoVerde - Equipe</title>
-
-    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
-    <link href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
 
     <style>
@@ -21,30 +18,37 @@
         .foto:hover { transform:scale(1.08); box-shadow:0 10px 25px #00000050; }
         footer { background:#1e6d1e; color:white; text-align:center; padding:20px; margin-top:60px; box-shadow:0 -3px 12px #00000040; }
     </style>
+    <link rel="stylesheet" href="assets/site.css">
 </head>
 
 <body>
 
-<header>
-    <h1 style="font-family: 'Reenie Beanie', cursive; font-size: 3.2rem;">
-    🌱 EcoVerde</h1>
-    <p>Transformando garrafas PET em vida</p>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html" aria-label="EcoVerde — página inicial">
+      <span class="brand__mark" aria-hidden="true">EV</span>
+      <span class="brand__name">EcoVerde</span>
+    </a>
+    <p class="site-header__tagline">Transformando garrafas PET em vida</p>
+  </div>
 </header>
 
-<nav>
-    <a href="index.html"><span class="material-icons">home</span> Início</a>
-    <a href="sobre.html"><span class="material-icons">eco</span> Sobre</a>
-    <a href="desenvolvimento.html"><span class="material-icons">handyman</span> Desenvolvimento</a>
-    <a href="solucoes.html"><span class="material-icons">lightbulb</span> Soluções</a>
-    <a href="impactos.html"><span class="material-icons">public</span> Impactos</a>
-    <a href="equipe.html"><span class="material-icons">groups</span> Equipe</a>
-    <a href="enem.html"><span class="material-icons">school</span> ENEM</a>
-    <a href="pdf.html"><span class="material-icons">picture_as_pdf</span> PDF</a>
+<nav class="site-nav" aria-label="Navegação principal">
+  <div class="site-nav__inner">
+    <a href="index.html">Início</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="desenvolvimento.html">Desenvolvimento</a>
+    <a href="solucoes.html">Soluções</a>
+    <a href="impactos.html">Impactos</a>
+    <a href="equipe.html" aria-current="page">Equipe</a>
+    <a href="enem.html">ENEM</a>
+    <a href="pdf.html">PDF</a>
+  </div>
 </nav>
 
-<section>
+<main id="conteudo" class="content-section">
     <div class="card">
-        <h2>Equipe EcoVerde</h2>
+        <h1 class="page-title">Equipe EcoVerde</h1>
         <p>Conheça os integrantes responsáveis pela criação e execução do projeto.</p>
 
         <div class="grid">
@@ -71,17 +75,14 @@
 
         </div>
     </div>
-</section>
+</main>
 
-<footer>
-    <span style="font-size:1.2rem;">🌱</span><br>
-    © <script>document.write(new Date().getFullYear())</script> — Projeto EcoVerde  
-    <br>IFAL – Campus São Miguel dos Campos
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p class="footer-brand">EcoVerde</p>
+    <p class="footer-copy">© <script>document.write(new Date().getFullYear())</script> — Projeto EcoVerde</p>
+    <p class="footer-context">IFAL – Campus São Miguel dos Campos</p>
+  </div>
 </footer>
-
-</body>
-</html>
-
-
 </body>
 </html>
