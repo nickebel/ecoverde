@@ -9,7 +9,7 @@
   --color-muted: #5F665F;
   --color-forest: #1B4332;
   --color-action: #2D6A4F;
-  --color-action-hover: #40916C;
+  --color-action-hover: #1B4332;
   --color-line: rgba(26, 29, 26, 0.14);
   --color-white: #FFFFFF;
 
@@ -19,7 +19,7 @@
 
   /* Layout */
   --content-wide: 1200px;
-  --content-reading: 68ch;
+  --content-reading: 65ch;
   --page-gutter: clamp(20px, 5vw, 64px);
   --radius-small: 3px;
 
