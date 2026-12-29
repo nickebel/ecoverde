@@ -1,12 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>EcoVerde - Início</title>
-
-    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
-<link href="https://fonts.googleapis.com/css2?family=Reenie+Beanie&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
 
     <style>
@@ -112,48 +109,108 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="assets/site.css">
 </head>
 
 <body>
 
-<header>
-    <h1 style="font-family: 'Reenie Beanie', cursive; font-size: 3.2rem;">🌱 EcoVerde</h1>
-    <p>Transformando garrafas PET em vida</p>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html" aria-label="EcoVerde — página inicial">
+      <span class="brand__mark" aria-hidden="true">EV</span>
+      <span class="brand__name">EcoVerde</span>
+    </a>
+    <p class="site-header__tagline">Transformando garrafas PET em vida</p>
+  </div>
 </header>
 
-<nav>
-    <a href="index.html"><span class="material-icons">home</span> Início</a>
-    <a href="sobre.html"><span class="material-icons">eco</span> Sobre</a>
-    <a href="desenvolvimento.html"><span class="material-icons">handyman</span> Desenvolvimento</a>
-    <a href="solucoes.html"><span class="material-icons">lightbulb</span> Soluções</a>
-    <a href="impactos.html"><span class="material-icons">public</span> Impactos</a>
-    <a href="equipe.html"><span class="material-icons">groups</span> Equipe</a>
-    <a href="enem.html"><span class="material-icons">school</span> ENEM</a>
-    <a href="pdf.html"><span class="material-icons">picture_as_pdf</span> PDF</a>
+<nav class="site-nav" aria-label="Navegação principal">
+  <div class="site-nav__inner">
+    <a href="index.html" aria-current="page">Início</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="desenvolvimento.html">Desenvolvimento</a>
+    <a href="solucoes.html">Soluções</a>
+    <a href="impactos.html">Impactos</a>
+    <a href="equipe.html">Equipe</a>
+    <a href="enem.html">ENEM</a>
+    <a href="pdf.html">PDF</a>
+  </div>
 </nav>
 
-<section>
-    <div class="card">
-        <h2>Bem-vindo!</h2>
-        <p>
-            Aqui você encontra todas as informações sobre o projeto EcoVerde: propósito,
-            desenvolvimento, impacto, propostas e o PDF completo para leitura.
-        </p>
-
-        <img class="img-banner"
-             src="assets/img/WhatsApp Image 2025-11-18 at 08.27.54.jpeg"
-             alt="Mini mudas sustentáveis">
+<main id="conteudo" class="home-main">
+  <section class="hero" aria-labelledby="home-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Bem-vindo! · Projeto ambiental do IFAL</p>
+      <h1 id="home-title">Garrafas PET que ganham <span>uma nova vida.</span></h1>
+      <p class="hero-description">
+        Aqui você encontra todas as informações sobre o projeto EcoVerde: propósito,
+        desenvolvimento, impacto, propostas e o PDF completo para leitura.
+      </p>
+      <div class="hero-actions">
+        <a class="button" href="sobre.html">Conheça o projeto <span aria-hidden="true">↗</span></a>
+        <a class="button-link" href="pdf.html">Acessar PDF completo</a>
+      </div>
     </div>
-</section>
 
-<footer>
-    <span style="font-size:1.2rem;">🌱</span><br>
-    © <script>document.write(new Date().getFullYear())</script> — Projeto EcoVerde  
-    <br>IFAL – Campus São Miguel dos Campos
+    <figure class="hero-media">
+      <img
+        src="assets/img/WhatsApp Image 2025-11-18 at 08.27.54.jpeg"
+        alt="Mini mudas sustentáveis"
+        loading="eager"
+        fetchpriority="high">
+      <figcaption>
+        <span>REAPROVEITAMENTO</span>
+        <span>Mini-mudas sustentáveis</span>
+      </figcaption>
+    </figure>
+  </section>
+
+  <section class="process-section" aria-labelledby="process-title">
+    <div class="process-inner">
+      <div class="process-heading">
+        <p class="eyebrow">O projeto em prática</p>
+        <h2 id="process-title">Uma nova função para o que seria descartado.</h2>
+        <p>O EcoVerde une reaproveitamento, criatividade e consciência ecológica para aproximar a comunidade do cuidado ambiental.</p>
+      </div>
+
+      <div class="process-grid">
+        <a class="process-item" href="sobre.html">
+          <span class="process-number">01</span>
+          <span>
+            <h3>Reaproveitar</h3>
+            <p>Garrafas PET transformadas em potes para mini-mudas.</p>
+          </span>
+          <span class="process-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="process-item" href="desenvolvimento.html">
+          <span class="process-number">02</span>
+          <span>
+            <h3>Preparar</h3>
+            <p>Corte, limpeza e preparação dos recipientes no campus.</p>
+          </span>
+          <span class="process-arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="process-item" href="solucoes.html">
+          <span class="process-number">03</span>
+          <span>
+            <h3>Cultivar</h3>
+            <p>Mini-mudas e práticas ecológicas simples e acessíveis.</p>
+          </span>
+          <span class="process-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p class="footer-brand">EcoVerde</p>
+    <p class="footer-copy">© <script>document.write(new Date().getFullYear())</script> — Projeto EcoVerde</p>
+    <p class="footer-context">IFAL – Campus São Miguel dos Campos</p>
+  </div>
 </footer>
-
-</body>
-</html>
-
 </body>
 </html>
